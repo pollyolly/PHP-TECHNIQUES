@@ -1,5 +1,5 @@
 ### PHP-TECHNIQUES
-[CONTROLLER](https://#)
+[CONTROLLER](/#)
 
 API Ready and Organized Controllers
 ```
