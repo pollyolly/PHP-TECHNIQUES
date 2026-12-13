@@ -1,4 +1,15 @@
 ### PHP-TECHNIQUES
+[CONTROLLER](https://#)
+
+API Ready and Organized Controllers
+```
+https://sample_application.com/LoginUser
+https://sample_application.com/AddUser
+https://sample_application.com/UpdateUser
+https://sample_application.com/DeleteUser
+https://sample_application.com/ListUser
+```
+
 [NAMESPACES](https://www.php.net/manual/en/language.namespaces.php)
 ```php
 file1:
