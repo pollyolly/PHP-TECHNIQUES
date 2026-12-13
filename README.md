@@ -3,10 +3,15 @@
 
 API Ready and Organized Controllers
 ```
+/app/Controllers/LoginUser.php
 https://sample_application.com/LoginUser
+/app/Controllers/AddUser.php
 https://sample_application.com/AddUser
+/app/Controllers/UpdateUser.php
 https://sample_application.com/UpdateUser
+/app/Controllers/DeleteUser.php
 https://sample_application.com/DeleteUser
+/app/Controllers/ListUser.php
 https://sample_application.com/ListUser
 ```
 
