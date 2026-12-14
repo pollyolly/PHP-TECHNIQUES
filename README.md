@@ -14,6 +14,12 @@ https://sample_application.com/UserDelete
 /app/Controllers/UserList.php
 https://sample_application.com/UserList
 ```
+Naming
+```
+1. CamelCase - 
+2. Organized - "MembersAdd", "MembersUpdate", "MembersDelete", "MembersSelect", "MembersList"
+3. Function - action word (addMembers)
+```
 
 [NAMESPACES](https://www.php.net/manual/en/language.namespaces.php)
 ```php
