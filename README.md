@@ -1,7 +1,7 @@
 ### PHP-TECHNIQUES
 [CONTROLLER](/#)
 
-API Ready and Organized Controllers
+API Ready and Organized Controllers. File based Organization and Action.
 ```
 /app/Controllers/UserLogin.php
 https://sample_application.com/UserLogin
